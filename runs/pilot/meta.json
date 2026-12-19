@@ -1,0 +1,18 @@
+{
+  "hash": "12cc6b5693af2850e85fbae09e2850063a8123563e9ac9db655f667ded4e7d2f",
+  "model": "/data_sdd/lekang/training/SAELens/models/models--Qwen--Qwen3.5-2B-Base/snapshots/b1485b2fa6dfa1287294f269f5fb618e03d52d7c",
+  "seed": 20261218,
+  "batch": 32,
+  "ends": [
+    7,
+    11,
+    15
+  ],
+  "strength": 0.5,
+  "damping": 0.5,
+  "torch": "2.9.1+cu126",
+  "transformers": "5.23.0",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "uuid": "GPU-aed0ebaa-0611-ae2a-2f83-5903df0ba745",
+  "total": 3072
+}

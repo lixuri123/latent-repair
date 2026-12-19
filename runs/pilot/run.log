@@ -1,0 +1,66 @@
+2026-12-18T21:56:29+08:00
+{'hash': '12cc6b5693af2850e85fbae09e2850063a8123563e9ac9db655f667ded4e7d2f', 'model': '/data_sdd/lekang/training/SAELens/models/models--Qwen--Qwen3.5-2B-Base/snapshots/b1485b2fa6dfa1287294f269f5fb618e03d52d7c', 'seed': 20261218, 'batch': 32, 'ends': (7, 11, 15), 'strength': 0.5, 'damping': 0.5, 'torch': '2.9.1+cu126', 'transformers': '5.23.0', 'gpu': 'NVIDIA A800 80GB PCIe', 'uuid': 'GPU-aed0ebaa-0611-ae2a-2f83-5903df0ba745', 'total': 3072}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Native forward max difference 55 0.0
+32/3072 elapsed=6.8s {'hop1': np.float64(0.844), 'hop2': np.float64(0.938), 'base': np.float64(0.719), 'gold11': np.float64(0.719), 'loop11': np.float64(0.594), 'gold_loop11': np.float64(0.625)}
+160/3072 elapsed=12.1s {'hop1': np.float64(0.906), 'hop2': np.float64(0.938), 'base': np.float64(0.625), 'gold11': np.float64(0.688), 'loop11': np.float64(0.344), 'gold_loop11': np.float64(0.438)}
+288/3072 elapsed=17.4s {'hop1': np.float64(0.938), 'hop2': np.float64(0.875), 'base': np.float64(0.531), 'gold11': np.float64(0.594), 'loop11': np.float64(0.438), 'gold_loop11': np.float64(0.406)}
+416/3072 elapsed=22.8s {'hop1': np.float64(1.0), 'hop2': np.float64(0.969), 'base': np.float64(0.469), 'gold11': np.float64(0.562), 'loop11': np.float64(0.344), 'gold_loop11': np.float64(0.438)}
+544/3072 elapsed=28.2s {'hop1': np.float64(0.969), 'hop2': np.float64(1.0), 'base': np.float64(0.469), 'gold11': np.float64(0.625), 'loop11': np.float64(0.375), 'gold_loop11': np.float64(0.406)}
+672/3072 elapsed=33.6s {'hop1': np.float64(1.0), 'hop2': np.float64(0.938), 'base': np.float64(0.438), 'gold11': np.float64(0.469), 'loop11': np.float64(0.375), 'gold_loop11': np.float64(0.406)}
+800/3072 elapsed=39.0s {'hop1': np.float64(0.906), 'hop2': np.float64(1.0), 'base': np.float64(0.438), 'gold11': np.float64(0.5), 'loop11': np.float64(0.25), 'gold_loop11': np.float64(0.25)}
+928/3072 elapsed=44.4s {'hop1': np.float64(1.0), 'hop2': np.float64(0.906), 'base': np.float64(0.469), 'gold11': np.float64(0.562), 'loop11': np.float64(0.438), 'gold_loop11': np.float64(0.469)}
+1056/3072 elapsed=50.0s {'hop1': np.float64(1.0), 'hop2': np.float64(0.875), 'base': np.float64(0.438), 'gold11': np.float64(0.5), 'loop11': np.float64(0.281), 'gold_loop11': np.float64(0.281)}
+1184/3072 elapsed=56.0s {'hop1': np.float64(0.969), 'hop2': np.float64(0.875), 'base': np.float64(0.625), 'gold11': np.float64(0.594), 'loop11': np.float64(0.469), 'gold_loop11': np.float64(0.531)}
+1312/3072 elapsed=62.2s {'hop1': np.float64(0.969), 'hop2': np.float64(1.0), 'base': np.float64(0.5), 'gold11': np.float64(0.5), 'loop11': np.float64(0.469), 'gold_loop11': np.float64(0.469)}
+1440/3072 elapsed=69.1s {'hop1': np.float64(0.938), 'hop2': np.float64(0.938), 'base': np.float64(0.531), 'gold11': np.float64(0.594), 'loop11': np.float64(0.375), 'gold_loop11': np.float64(0.406)}
+1568/3072 elapsed=76.7s {'hop1': np.float64(1.0), 'hop2': np.float64(0.906), 'base': np.float64(0.5), 'gold11': np.float64(0.438), 'loop11': np.float64(0.312), 'gold_loop11': np.float64(0.344)}
+1696/3072 elapsed=85.7s {'hop1': np.float64(0.844), 'hop2': np.float64(0.906), 'base': np.float64(0.469), 'gold11': np.float64(0.438), 'loop11': np.float64(0.312), 'gold_loop11': np.float64(0.281)}
+1824/3072 elapsed=93.4s {'hop1': np.float64(0.969), 'hop2': np.float64(1.0), 'base': np.float64(0.531), 'gold11': np.float64(0.688), 'loop11': np.float64(0.5), 'gold_loop11': np.float64(0.562)}
+1952/3072 elapsed=101.7s {'hop1': np.float64(0.938), 'hop2': np.float64(0.969), 'base': np.float64(0.531), 'gold11': np.float64(0.562), 'loop11': np.float64(0.406), 'gold_loop11': np.float64(0.531)}
+2080/3072 elapsed=110.6s {'hop1': np.float64(0.938), 'hop2': np.float64(0.875), 'base': np.float64(0.5), 'gold11': np.float64(0.562), 'loop11': np.float64(0.562), 'gold_loop11': np.float64(0.562)}
+2208/3072 elapsed=119.4s {'hop1': np.float64(1.0), 'hop2': np.float64(1.0), 'base': np.float64(0.625), 'gold11': np.float64(0.719), 'loop11': np.float64(0.5), 'gold_loop11': np.float64(0.469)}
+2336/3072 elapsed=128.3s {'hop1': np.float64(0.906), 'hop2': np.float64(1.0), 'base': np.float64(0.562), 'gold11': np.float64(0.531), 'loop11': np.float64(0.438), 'gold_loop11': np.float64(0.438)}
+2464/3072 elapsed=137.2s {'hop1': np.float64(0.938), 'hop2': np.float64(0.938), 'base': np.float64(0.406), 'gold11': np.float64(0.375), 'loop11': np.float64(0.344), 'gold_loop11': np.float64(0.375)}
+Native forward max difference 57 0.0
+2592/3072 elapsed=146.3s {'hop1': np.float64(0.938), 'hop2': np.float64(0.844), 'base': np.float64(0.844), 'gold11': np.float64(0.875), 'loop11': np.float64(0.812), 'gold_loop11': np.float64(0.812)}
+2720/3072 elapsed=155.5s {'hop1': np.float64(1.0), 'hop2': np.float64(0.969), 'base': np.float64(0.938), 'gold11': np.float64(0.969), 'loop11': np.float64(0.938), 'gold_loop11': np.float64(0.938)}
+2848/3072 elapsed=164.7s {'hop1': np.float64(0.906), 'hop2': np.float64(0.938), 'base': np.float64(0.938), 'gold11': np.float64(0.969), 'loop11': np.float64(0.875), 'gold_loop11': np.float64(0.875)}
+2976/3072 elapsed=173.9s {'hop1': np.float64(0.875), 'hop2': np.float64(0.938), 'base': np.float64(0.938), 'gold11': np.float64(0.938), 'loop11': np.float64(0.906), 'gold_loop11': np.float64(0.938)}
+3072/3072 elapsed=181.6s {'hop1': np.float64(0.938), 'hop2': np.float64(0.781), 'base': np.float64(0.812), 'gold11': np.float64(0.875), 'loop11': np.float64(0.844), 'gold_loop11': np.float64(0.875)}
+GPU stage complete
+Traceback (most recent call last):
+  File "/data_sdd/lekang/training/latent-repair/analyze.py", line 135, in <module>
+    analyze()
+    ~~~~~~~^^
+  File "/data_sdd/lekang/training/latent-repair/analyze.py", line 59, in analyze
+    rows,meta,d = load()
+                  ~~~~^^
+  File "/data_sdd/lekang/training/latent-repair/analyze.py", line 19, in load
+    assert read("gpu_done.json") and read("controls_done.json")
+                                     ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/data_sdd/lekang/training/latent-repair/analyze.py", line 11, in read
+    return json.loads((OUT/name).read_text())
+                      ~~~~~~~~~~~~~~~~~~~~^^
+  File "/data_sdd/lekang/envs/saelens/lib/python3.13/pathlib/_local.py", line 546, in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data_sdd/lekang/envs/saelens/lib/python3.13/pathlib/_abc.py", line 632, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data_sdd/lekang/envs/saelens/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data_sdd/lekang/training/latent-repair/runs/pilot/controls_done.json'
+exit=1
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+Controls 32 elapsed 5.2
+Controls 544 elapsed 17.0
+Controls 1056 elapsed 29.7
+Controls 1568 elapsed 42.4
+Controls 2080 elapsed 55.3
+Controls 2592 elapsed 68.3
+Controls complete
+controls_exit=0
